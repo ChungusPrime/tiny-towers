@@ -20,11 +20,12 @@
     "build-nolog": "vite build --config vite/config.prod.mjs"
   },
   "devDependencies": {
-    "typescript": "~5.7.2",
-    "vite": "^6.3.1"
+    "typescript": "^7.0.2",
+    "vite": "^8.2.1"
   },
   "dependencies": {
-    "phaser": "4.0.0",
-    "terser": "^5.39.0"
+    "easystarjs": "^0.4.4",
+    "phaser": "^4.2.1",
+    "terser": "^5.50.0"
   }
 }

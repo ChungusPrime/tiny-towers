@@ -22,9 +22,7 @@ export default defineConfig({
     build: {
         rollupOptions: {
             output: {
-                manualChunks: {
-                    phaser: ['phaser']
-                }
+                manualChunks: (id) => id.includes('node_modules/phaser') ? 'phaser' : undefined
             }
         },
         minify: 'terser',
